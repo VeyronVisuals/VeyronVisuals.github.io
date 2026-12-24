@@ -23,11 +23,11 @@
 <section id="videos"><div class="kicker">03 / CONTENT</div><h2>WATCH THE <span class="red">ACTION.</span></h2><p class="copy">Explore my automotive videos, car spotting footage and latest uploads.</p><div class="grid" style="margin-top:22px"><a class="panel" href="https://www.youtube.com/@VeyronVisuals/videos" target="_blank" rel="noopener"><div style="font-size:30px;color:#e00017">▶</div><h3>YOUTUBE VIDEOS</h3><p class="copy">Watch my latest uploads ↗</p></a><a class="panel" href="https://www.youtube.com/@VeyronVisuals/shorts" target="_blank" rel="noopener"><div style="font-size:30px;color:#e00017">▶</div><h3>YOUTUBE SHORTS</h3><p class="copy">Short automotive moments ↗</p></a></div><a class="btn" href="https://www.youtube.com/@VeyronVisuals" target="_blank" rel="noopener">SUBSCRIBE ON YOUTUBE ↗</a></section>
 <section id="contact"><div class="kicker">04 / CONTACT & SOCIALS</div><h2>LET'S <span class="red">CONNECT.</span></h2><p class="copy">Want to reach out? For contact, please message me through Discord.</p><div class="social"><a href="https://www.youtube.com/@VeyronVisuals" target="_blank" rel="noopener">YOUTUBE ↗</a></div><div class="notice"><strong style="color:white">⚠ PLEASE READ</strong><br>I do not steal videos. If you see different watermarks on my videos, this is because I've changed my name multiple times.<br><strong style="color:white">Previous names:</strong> AjWyd, AjCarSpots, RevueltoSpots and Revuelto.Visuals.<br>Please do not steal, reupload or use my videos without permission. Copyright action may be taken.<br>Please do not ask for my phone number. If you wish to contact me, please reach out through Discord.</div></section>
 </main><footer><span>© 2026 VEYRONVISUALS</span><span>BUILT FOR THE LOVE OF CARS.</span></footer></div><script>
-const YOUTUBE_API_KEY = 'PASTE_YOUR_API_KEY_HERE';
+const YOUTUBE_API_KEY = 'AIzaSyAtfYnPkgUMIrWJmOE93VyPmVLvDE4LIqk';
 async function updateSubscriberCount() {
   const counter = document.getElementById('subscriber-count');
   if (!counter) return;
-  if (YOUTUBE_API_KEY === 'PASTE_YOUR_API_KEY_HERE' || !YOUTUBE_API_KEY) return;
+  if (YOUTUBE_API_KEY === 'AIzaSyAtfYnPkgUMIrWJmOE93VyPmVLvDE4LIqk' || !YOUTUBE_API_KEY) return;
   try {
     const endpoint = `https://www.googleapis.com/youtube/v3/channels?part=statistics&forHandle=VeyronVisuals&key=${encodeURIComponent(YOUTUBE_API_KEY)}`;
     const response = await fetch(endpoint);
